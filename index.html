@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediZen Hospital</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="container">
+    <h3>MediZen Hospital</h3>
+    <div class="hamburger" id="hamburger">
+      <div></div><div></div><div></div>
+    </div>
+    <ul id="nav-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Departments</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#appointment">Appointment</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#emergency">Emergency</a></li>
+      <li><a href="#insurance">Insurance</a></li>
+      <li><a href="#newsletter">Newsletter</a></li>
+      <li><a href="#covid">Covid Updates</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#labs">Labs</a></li>
+      <li><a href="#pharmacy">Pharmacy</a></li>
+      <li><a href="#test-center">Test Center</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h2>MediZen Hospital</h2>
+<p>Your Health, Our Priority. Advanced medical care with experienced specialists and modern facilities.</p>
+<button class="btn-primary">Book Appointment</button>
+</section>
+
+<!-- Floating Buttons -->
+<div class="floating-bottom">
+  <button onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book Appointment</button>
+  <button onclick="document.getElementById('newsletter').scrollIntoView({behavior:'smooth'})">Subscribe Newsletter</button>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Us</button>
+</div>
+
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>MediZen Hospital has been serving the community with dedication for over 20 years. Our multidisciplinary team includes top doctors, nurses, and support staff who provide comprehensive healthcare services. We combine cutting-edge technology with compassionate care, ensuring each patient receives personalized attention. From preventive care to specialized treatment, our hospital aims to improve lives with excellence and trust.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<!-- <section id="about" data-aos="fade-up">
+  <div class="container"><h2>About Us</h2><p>HealthyCare Hospital has been serving for 20+ years...</p></div>
+</section> -->
+
+<!-- SERVICES -->
+<section id="services" data-aos="fade-up">
+  <div class="container"><h2>Our Departments</h2>
+    <div class="service-cards">
+      <div class="service-card"><h3>Cardiology</h3><p>Heart care, advanced procedures, rehabilitation...</p></div>
+      <div class="service-card"><h3>Neurology</h3><p>Brain & nervous system disorders, expert neurologists...</p></div>
+      <div class="service-card"><h3>Orthopedics</h3><p>Bones, joints, muscles care, surgeries & physiotherapy...</p></div>
+      <div class="service-card"><h3>Pediatrics</h3><p>Child care, vaccinations, adolescent wellness...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors" data-aos="fade-up">
+  <div class="container"><h2>Our Specialists</h2>
+    <div class="doctor-cards">
+      <div class="doctor-card"><img src="https://images.unsplash.com/photo-1637059824899-a441006a6875?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGRvY3RvcnN8ZW58MHx8MHx8fDA%3D"><h3>Dr. Ahsan</h3><p>Cardiologist with 15 years experience...</p></div>
+      <div class="doctor-card"><img src="https://images.unsplash.com/photo-1741868643652-ff857430225b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZlbWFsZSUyMGRvY3RvcnN8ZW58MHx8MHx8fDA%3D"><h3>Dr. Numaira</h3><p>Neurologist specializing in stroke management...</p></div>
+      <div class="doctor-card"><img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZG9jdG9yc3xlbnwwfHwwfHx8MA%3D%3D"><h3>Dr. Imraan</h3><p>Orthopedic surgeon focusing on minimally invasive surgeries...</p></div>
+      <div class="doctor-card"><img src="https://plus.unsplash.com/premium_photo-1661440143331-58d4962a756d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGZlbWFsZSUyMGRvY3RvcnN8ZW58MHx8MHx8fDA%3D"><h3>Dr. Abiha</h3><p>Pediatrician providing care for infants to teens...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment" data-aos="fade-up">
+<div class="container"><h2>Book an Appointment</h2>
+<div class="highlight-section">
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone Number" required>
+<select required>
+<option value="">Select Department</option>
+<option>Cardiology</option>
+<option>Neurology</option>
+<option>Orthopedics</option>
+<option>Pediatrics</option>
+</select>
+<button type="submit" class="btn-primary">Book Now</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" data-aos="fade-up">
+<div class="container"><h2>Testimonials</h2>
+<div class="testimonial-cards">
+<div class="testimonial-card"><p>"Excellent care and friendly staff..." - Jane D.</p></div>
+<div class="testimonial-card"><p>"Doctors explained everything clearly..." - Robert K.</p></div>
+<div class="testimonial-card"><p>"Highly recommended for family healthcare..." - Mary L.</p></div>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" data-aos="fade-up">
+<div class="container"><h2>Gallery</h2>
+<div class="gallery-grid">
+<div class="gallery-card"><img src="https://images.unsplash.com/photo-1563932127565-699eeea1e17a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aG9zcGl0YWwlMjBwaWN0dXJlcyUyMHJvb20lMjBQT1JUUkFJVHxlbnwwfHwwfHx8MA%3D%3D"></div>
+<div class="gallery-card"><img src="https://images.unsplash.com/photo-1566806885837-6d7b4bb3029a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGhvc3BpdGFsJTIwcGljdHVyZXMlMjByb29tJTIwUE9SVFJBSVR8ZW58MHx8MHx8fDA%3D"></div>
+<div class="gallery-card"><img src="https://images.unsplash.com/photo-1704731832601-c15a82dc8ff3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGhvc3BpdGFsJTIwcGljdHVyZXMlMjByb29tJTIwUE9SVFJBSVR8ZW58MHx8MHx8fDA%3D"></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/155280871/photo/woman-anticpating-birth.jpg?s=612x612&w=0&k=20&c=pFAjXptraJRm_gM3GmclWMESdeV05WT9-1h0WzESOzQ="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/2042342062/photo/close-up-portrait-of-young-female-surgeon-doctor-wearing-protective-mask-and-hat-during-the.jpg?s=612x612&w=0&k=20&c=96AL8XyKfqp78JtACeh7X4ROQR2wIy3JoTWLaM5yuZY="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/1346549899/photo/grandfather-and-grandson-listen-to-music.jpg?s=612x612&w=0&k=20&c=__5DiqG5EVH_d_qCfujpkRlVhigzTp_aYEK0zwqdkPk="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/108175662/photo/sad-woman-sitting-in-hospital-wheelchair.jpg?s=612x612&w=0&k=20&c=9C7k5o4-2mbF4XJTCBV2U6-9Iuuw3U8LuamDKbMQ674="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/120989116/photo/female-nurse-checking-girls-temperature.jpg?s=612x612&w=0&k=20&c=L_bby5pMM5mIlckPkrXArjzUBrFby4MS0lOF0pqPYPY="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/1004210062/photo/newborn-baby-in-hospital.jpg?s=612x612&w=0&k=20&c=dTqYA31maN8Qkc8J6NRdOCrsZ6SfdxUgXJ_loZnaXyE="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/1128803306/photo/corridor-hallway.jpg?s=612x612&w=0&k=20&c=DuFeXowqt9UGRVNXTs_b5oJCvkKiZ89u-xVrgXpNKag="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/501227016/photo/chemo-therapy.jpg?s=612x612&w=0&k=20&c=nXna2z3KvPKz7MFnEcbgqo-f6a6PJlv8o68ta2zNxGg="></div>
+<div class="gallery-card"><img src="https://media.istockphoto.com/id/174647439/photo/after-eye-surgery.jpg?s=612x612&w=0&k=20&c=XZuMi-V2AEYI2Z0Scl9UJiHI8CvwGp1G92kALk403Mk="></div>
+
+</div>
+</div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" data-aos="fade-up">
+<div class="container"><h2>Health Blog</h2>
+<div class="blog-cards">
+<div class="blog-card"><h3>Understanding Heart Health</h3><p>Heart disease is leading cause...</p></div>
+<div class="blog-card"><h3>Neurology Breakthroughs</h3><p>Recent advancements in neurology...</p></div>
+<div class="blog-card"><h3>Pediatric Nutrition</h3><p>Healthy diet for children...</p></div>
+</div>
+</div>
+</section>
+
+<!-- EMERGENCY -->
+<section id="emergency" data-aos="fade-up">
+  <div class="container">
+    <h2>Emergency Services</h2>
+    <p>Our 24/7 emergency department is equipped with advanced life-saving equipment and a team of highly trained emergency physicians and nurses. Immediate care for accidents, heart attacks, strokes, trauma, and critical conditions.</p>
+  </div>
+</section>
+
+<!-- INSURANCE -->
+<section id="insurance" data-aos="fade-up">
+  <div class="container">
+    <h2>Insurance Partners</h2>
+    <p>We are partnered with major insurance providers to ease your hospital bills. Submit insurance details at the time of admission and avail hassle-free claims. Your health comes first, financial worries second.</p>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter" data-aos="fade-up">
+  <div class="container">
+    <h2>Subscribe to Our Newsletter</h2>
+    <div class="highlight-section">
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- COVID UPDATES -->
+<section id="covid" data-aos="fade-up">
+  <div class="container">
+    <h2>COVID-19 Updates</h2>
+    <p>Stay informed with the latest COVID-19 guidelines, vaccination drives, testing protocols, and hospital precautions. Your safety is our priority.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-up">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <div class="highlight-section">
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" data-aos="fade-up">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <p>Q1: How to book an appointment?<br>A1: Use our online appointment form or call our reception.<br><br>
+       Q2: Are emergency services available 24/7?<br>A2: Yes, we provide round-the-clock emergency care.<br><br>
+       Q3: Do you accept insurance?<br>A3: Yes, we partner with most major insurance providers.</p>
+  </div>
+</section>
+
+<!-- LABS -->
+<section id="labs" data-aos="fade-up">
+  <div class="container">
+    <h2>Laboratory Services</h2>
+    <p>Advanced diagnostic labs with rapid and accurate test results. Our lab includes biochemistry, hematology, microbiology, and radiology services.</p>
+  </div>
+</section>
+
+<!-- PHARMACY -->
+<section id="pharmacy" data-aos="fade-up">
+  <div class="container">
+    <h2>Pharmacy</h2>
+    <p>In-house pharmacy providing prescription medications, over-the-counter drugs, and health supplements. 24/7 availability for patient convenience.</p>
+  </div>
+</section>
+
+<!-- TEST CENTER -->
+<section id="test-center" data-aos="fade-up">
+  <div class="container">
+    <h2>Test Center</h2>
+    <p>Modern test center for all routine and specialized medical tests. Fast results, certified staff, and state-of-the-art equipment ensure reliability and efficiency.</p>
+  </div>
+</section>
+
+<!-- FOOOTER -->
+<footer><p>© 2025 MediZen  Hospital. All Rights Reserved.</p></footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
